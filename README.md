@@ -375,11 +375,6 @@ This project relates to the following research domains:
 # Author
 
 ## Afza Anjum
-
 - FAST NUCES
-- Generative AI Course Faculty
-- Open-source Python ecosystem
-- Groq API
-- NetworkX contributors
 
 ---
