@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Ignore nested pycache folders anywhere
+**/__pycache__/
+
+# Ignore pycache inside artifacts specifically
+artifacts/**/__pycache__/
+
+# Ignore the project backup/submission folder
+Docs/
